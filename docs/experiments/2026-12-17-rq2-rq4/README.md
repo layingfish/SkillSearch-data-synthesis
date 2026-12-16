@@ -27,6 +27,34 @@
 
 ![批量吞吐与 nDCG@10](rq2/throughput.png)
 
+[统一 BF16 数值](rq2/bf16.csv)
+
+下列补充图使用 BF16 编码器和解码器，FP32 排名计算，性能坐标为该精度下重新测得的全测试集 nDCG@10。吞吐图仍用随机顺序，CSV 另列按字符长度分批的实测结果。Qwen3 指 Qwen3-Embedding-0.6B。
+
+### 统一 BF16 的单条延迟
+
+[PDF](rq2/latency_bf16.pdf) · [PNG](rq2/latency_bf16.png)
+
+![统一 BF16 的单条延迟](rq2/latency_bf16.png)
+
+### 统一 BF16 的批量吞吐
+
+[PDF](rq2/throughput_bf16.pdf) · [PNG](rq2/throughput_bf16.png)
+
+![统一 BF16 的批量吞吐](rq2/throughput_bf16.png)
+
+[提前读出数值](rq2/exit_depth.csv)
+
+提前读出使用同一基准的受控正例训练模型，在第 0、1、2 个状态计算得分。菱形表示单独训练的 K=0 模型。该组使用统一训练对照，权重可能与主表不同。
+
+把读出位置从状态 2 提前到状态 1，Core75、SRA-Bench、ToolRet、SynthTools 的单条中位延迟分别降低 16.24%、19.96%、18.81%、12.65%，对应 nDCG@10 变化为 −0.08、+0.03、−0.03、−0.40 个百分点。
+
+### 反馈步数与性能
+
+[PDF](rq2/exit_depth.pdf) · [PNG](rq2/exit_depth.png)
+
+![反馈步数与性能](rq2/exit_depth.png)
+
 ## RQ4 · 检索到首个正例后能否找齐整组
 
 [完整覆盖率计数](rq4/coverage.csv) · [Skill 曲线](rq4/skill_curves.csv) · [Tool 曲线](rq4/tool_curves.csv) · [Skill 案例名次](rq4/skill_ranks.csv) · [Tool 案例名次](rq4/tool_ranks.csv)
@@ -52,7 +80,7 @@
 
 ![技能案例的金标排名](rq4/skill_examples.png)
 
-工具曲线的蓝色虚线在每个 k 分别取外部方法中最高的 FC@k。中间一栏排除了 744 道与训练查询逐字重复的 ToolRet 多正例题。
+工具曲线的蓝色虚线在每个 k 分别取外部方法中最高的 FC@k。以 ToolRet 为例，表中按整体 nDCG@10 选择的对照是 Qwen3，找全 696 题。图中 k=10 时覆盖最多的外部方法为 ToolGen，找全 1,096 题。Ours 在这 3,559 道多正例题中找全 1,206 题。中间一栏排除了 744 道与训练查询逐字重复的多正例题。
 
 ### 工具完整覆盖率
 
