@@ -1,0 +1,30 @@
+% Requires booktabs and graphicx.
+\providecommand{\method}{Ours}
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Full-test nDCG@10 (N, \%), median single-query latency (L, ms), and throughput at batch size eight (Q, queries/s) under the RQ1 configurations. We measure 64 queries per benchmark in three repetitions, including tokenization, search, and any query expansion or reranking. BM25 uses one CPU thread. Neural stages use a single A800 GPU per request stream. For SkillRepFull we sum the two independently measured stages for each request.}
+\label{tab:rq2-efficiency}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{l*{4}{rrr}}
+\toprule
+Method & \multicolumn{3}{c}{Core75} & \multicolumn{3}{c}{SRA-Bench} & \multicolumn{3}{c}{ToolRet} & \multicolumn{3}{c}{SynthTools} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13}
+ & N$\uparrow$ & L$\downarrow$ & Q$\uparrow$ & N$\uparrow$ & L$\downarrow$ & Q$\uparrow$ & N$\uparrow$ & L$\downarrow$ & Q$\uparrow$ & N$\uparrow$ & L$\downarrow$ & Q$\uparrow$ \\
+\midrule
+BM25 & 66.41 & 1.37 & 720.07 & 58.26 & 1.16 & 709.92 & 31.45 & 1.23 & 898.48 & 60.08 & 3.18 & 318.85 \\
+Qwen3-Embedding-0.6B & 66.77 & 40.64 & 19.33 & 55.11 & 24.06 & 71.87 & 40.48 & 24.62 & 232.22 & 37.41 & 25.29 & 67.08 \\
+NCI & 62.18 & 51.48 & 51.27 & 60.45 & 50.47 & 53.92 & 31.67 & 47.95 & 75.19 & 82.17 & 59.90 & 42.33 \\
+GenRet & 58.06 & 38.34 & 75.67 & 50.26 & 38.97 & 82.71 & 25.92 & 37.53 & 147.95 & 64.16 & 37.10 & 75.15 \\
+SkillReason & 75.45 & 26.35 & 82.43 & 76.87 & 25.55 & 71.93 & -- & -- & -- & -- & -- & -- \\
+SkillRepFull & 76.00 & 15447.01 & 0.39 & 85.01 & 14577.92 & 0.34 & -- & -- & -- & -- & -- & -- \\
+SkillRouter & 81.52 & 414.05 & 2.70 & 83.04 & 24.96 & 70.61 & -- & -- & -- & -- & -- & -- \\
+ToolGen & -- & -- & -- & -- & -- & -- & 29.08 & 64.05 & 30.11 & 85.26 & 92.90 & 8.13 \\
+ToolWeaver & -- & -- & -- & -- & -- & -- & 25.60 & 96.17 & 17.24 & 89.71 & 147.48 & 5.09 \\
+\midrule
+\method & 83.22 & 62.04 & 18.12 & 87.96 & 58.40 & 15.97 & 45.87 & 61.71 & 74.98 & 89.06 & 71.63 & 50.52 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,34 @@
+﻿benchmark,index,method,gold_name,rank
+Core75,71,SkillRepFull,audio-extractor,29
+Core75,71,SkillRepFull,energy-calculator,13
+Core75,71,SkillRepFull,pause-detector,9
+Core75,71,SkillRepFull,report-generator,1
+Core75,71,SkillRepFull,segment-combiner,3
+Core75,71,SkillRepFull,silence-detector,8
+Core75,71,SkillRepFull,video-processor,2
+Core75,71,SkillRouter,audio-extractor,20
+Core75,71,SkillRouter,energy-calculator,5
+Core75,71,SkillRouter,pause-detector,8
+Core75,71,SkillRouter,report-generator,1
+Core75,71,SkillRouter,segment-combiner,17
+Core75,71,SkillRouter,silence-detector,7
+Core75,71,SkillRouter,video-processor,2
+Core75,71,Ours,audio-extractor,6
+Core75,71,Ours,energy-calculator,7
+Core75,71,Ours,pause-detector,3
+Core75,71,Ours,report-generator,4
+Core75,71,Ours,segment-combiner,5
+Core75,71,Ours,silence-detector,1
+Core75,71,Ours,video-processor,2
+SRA-Bench,bigcodebench_00102,SkillRepFull,"pandas — DataFrame Construction, Transformation, and Analysis",14
+SRA-Bench,bigcodebench_00102,SkillRepFull,"scikit-learn — Practical Reference for Preprocessing, Regression, Clustering, and Vectorization",27
+SRA-Bench,bigcodebench_00102,SkillRepFull,"matplotlib — Plotting API, Return Types, and Composition Recipes",4
+SRA-Bench,bigcodebench_00102,SkillRepFull,seaborn — Statistical Visualization Cookbook,1
+SRA-Bench,bigcodebench_00102,SkillRouter,"pandas — DataFrame Construction, Transformation, and Analysis",13
+SRA-Bench,bigcodebench_00102,SkillRouter,"scikit-learn — Practical Reference for Preprocessing, Regression, Clustering, and Vectorization",11
+SRA-Bench,bigcodebench_00102,SkillRouter,"matplotlib — Plotting API, Return Types, and Composition Recipes",8
+SRA-Bench,bigcodebench_00102,SkillRouter,seaborn — Statistical Visualization Cookbook,1
+SRA-Bench,bigcodebench_00102,Ours,"pandas — DataFrame Construction, Transformation, and Analysis",3
+SRA-Bench,bigcodebench_00102,Ours,"scikit-learn — Practical Reference for Preprocessing, Regression, Clustering, and Vectorization",2
+SRA-Bench,bigcodebench_00102,Ours,"matplotlib — Plotting API, Return Types, and Composition Recipes",4
+SRA-Bench,bigcodebench_00102,Ours,seaborn — Statistical Visualization Cookbook,1

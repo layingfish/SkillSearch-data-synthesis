@@ -1,0 +1,22 @@
+% Requires booktabs and graphicx.
+\providecommand{\method}{Ours}
+\begin{table*}[t]
+\centering
+\small
+\caption{Complete coverage at rank ten for multi-positive queries, using the RQ1 rankings. Each benchmark uses the external model with the highest overall nDCG@10 as its comparator. The right block retains only queries for which both systems rank the same relevant item first. The counts report queries for which all relevant items were retrieved.}
+\label{tab:rq4-complete}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrcrrr}
+\toprule
+& & \multicolumn{3}{c}{All multi-positive queries} && \multicolumn{3}{c}{Same correct first item} \\
+\cmidrule(lr){3-5} \cmidrule(lr){7-9}
+Benchmark & Comparator & Queries & \method & Comparator && Queries & \method & Comparator \\
+\midrule
+Core75 & SkillRouter & 51 & 41 & 30 &  & 24 & 23 & 18 \\
+SRA-Bench & SkillRepFull & 1249 & 892 & 797 &  & 605 & 439 & 399 \\
+ToolRet & Qwen3-Embedding-0.6B & 3559 & 1206 & 696 &  & 558 & 272 & 214 \\
+SynthTools & ToolWeaver & 7984 & 3231 & 3678 &  & 1482 & 750 & 828 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}
