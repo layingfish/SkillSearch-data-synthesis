@@ -1,0 +1,9 @@
+﻿dataset,run,baseline,scope,n,ours_complete,baseline_complete,only_ours,only_baseline,difference_pp
+Core75,RQ1,router,multi,51,41,30,11,0,21.568627450980394
+Core75,RQ1,router,same_correct_first,24,23,18,5,0,20.833333333333336
+SRA-Bench,RQ1,rep_full,multi,1249,892,797,186,91,7.606084867894314
+SRA-Bench,RQ1,rep_full,same_correct_first,605,439,399,79,39,6.6115702479338845
+ToolRet,RQ1,qwen,multi,3559,1206,696,587,77,14.329867940432708
+ToolRet,RQ1,qwen,same_correct_first,558,272,214,81,23,10.39426523297491
+SynthTools,RQ1,weaver,multi,7984,3231,3678,415,862,-5.598697394789581
+SynthTools,RQ1,weaver,same_correct_first,1482,750,828,64,142,-5.263157894736848

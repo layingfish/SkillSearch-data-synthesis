@@ -1,0 +1,81 @@
+{
+  "source": "74455845a2029a93a2fc385dcb4e8889e245b74d1dc2e657bacba4a287b5b4e5",
+  "example_rows": [
+    130702,
+    7984,
+    17130
+  ],
+  "edges": 6,
+  "mode": "Core75 real training rows, fp32 CPU, evaluation dropout disabled",
+  "variants": [
+    {
+      "variant": "full",
+      "states": [
+        0,
+        1,
+        2
+      ],
+      "temperatures": [
+        0.0675,
+        0.045,
+        0.03
+      ],
+      "loss": 1.2100189924240112,
+      "max_loss_error": 1.1920928955078125e-07,
+      "start_vector_grad": 7.363091572187841e-05,
+      "step_embedding_grads": [
+        0.0012575312284752727,
+        0.0010609895689412951
+      ]
+    },
+    {
+      "variant": "flat",
+      "states": [
+        0,
+        1,
+        2
+      ],
+      "temperatures": [
+        0.03,
+        0.03,
+        0.03
+      ],
+      "loss": 1.0155223608016968,
+      "max_loss_error": 1.1920928955078125e-07,
+      "start_vector_grad": 0.00013297778787091374,
+      "step_embedding_grads": [
+        0.001685118186287582,
+        0.0010609895689412951
+      ]
+    },
+    {
+      "variant": "last",
+      "states": [
+        2
+      ],
+      "temperatures": [
+        0.03
+      ],
+      "loss": 0.9960429072380066,
+      "max_loss_error": 0.0,
+      "start_vector_grad": 8.252554835053161e-05,
+      "step_embedding_grads": [
+        0.0021422100253403187,
+        0.003182970453053713
+      ]
+    },
+    {
+      "variant": "k0",
+      "states": [
+        0
+      ],
+      "temperatures": [
+        0.03
+      ],
+      "loss": 1.0390084981918335,
+      "max_loss_error": 0.0,
+      "start_vector_grad": 0.00022552823065780103,
+      "step_embedding_grads": []
+    }
+  ]
+}
