@@ -16,12 +16,13 @@
 
 ## 消融
 
-正文四种组合的 16 组实验已全部核验。本次快照包含 17 组已核验设置、51 个评测点、242,476 条逐题评测记录。末步监督和固定温度属于补充实验。[24 项清单](ablation/status.csv)中 `verified` 表示已完成检查点重载与排名核验，`pending` 表示尚未产生正式结果。
+正文四种组合的 16 组实验已全部核验。本次快照包含 19 组已核验设置、56 个评测点、274,598 条逐题评测记录。末步监督和固定温度属于补充实验。[24 项清单](ablation/status.csv)中 `verified` 表示已完成检查点重载与排名核验，`pending` 表示尚未产生正式结果。
 
 | 文件 | 内容 |
 |---|---|
 | [rq3.csv](ablation/rq3.csv) · [rq3_groups.csv](ablation/rq3_groups.csv) | 固定读出下的全量、单正例、多正例、训练可见性和正例数分组指标 |
 | [runs.csv](ablation/runs.csv) · [rq3_checkpoints.csv](ablation/rq3_checkpoints.csv) | 配置、训练预算、检查点和预测摘要、各观测点指标。`primary=True` 表示正式读出 |
+| [training_config.csv](ablation/training_config.csv) | 各组实际训练轮数、批量、码本、各状态温度和损失权重、学习率和优化器设置 |
 | [training_steps.csv.gz](ablation/training_steps.csv.gz) | 训练程序实际记录的步数、损失、各监督状态损失、梯度范数、学习率、速度与显存。未记录的步数未做插值 |
 | [rq1_rq3.csv](ablation/rq1_rq3.csv) · [ToolRet 核验](ablation/toolret_audit.csv) | 原主表和受控实验的权重及指标差异，ToolRet 已见和未见候选的排名统计 |
 | [索引核对](ablation/address_audit.csv) · [共现统计](ablation/pair_geometry.csv) · [损失复核](ablation/ce_verification.json) | 协同信号、语义 ID 和各步监督的核验数据 |

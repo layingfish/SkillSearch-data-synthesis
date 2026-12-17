@@ -19,6 +19,10 @@ SRA-Bench,sra_method_k0,rep_full,multi,1249,929,797,203,71,10.568454763811042
 SRA-Bench,sra_method_k0,rep_full,same_correct_first,608,456,403,86,33,8.717105263157897
 SRA-Bench,sra_semantic_k0,rep_full,multi,1249,911,797,189,75,9.127301841473178
 SRA-Bench,sra_semantic_k0,rep_full,same_correct_first,627,464,419,87,42,7.177033492822971
+SRA-Bench,sra_method_last,rep_full,multi,1249,932,797,201,66,10.808646917534027
+SRA-Bench,sra_method_last,rep_full,same_correct_first,608,464,409,89,34,9.046052631578949
+SRA-Bench,sra_method_flat,rep_full,multi,1249,954,797,219,62,12.570056044835864
+SRA-Bench,sra_method_flat,rep_full,same_correct_first,611,473,403,101,31,11.456628477905074
 ToolRet,RQ1,qwen,multi,3559,1206,696,587,77,14.329867940432708
 ToolRet,RQ1,qwen,same_correct_first,558,272,214,81,23,10.39426523297491
 ToolRet,tool_method_full,qwen,multi,3559,1002,696,638,332,8.597920764259623
@@ -29,6 +33,8 @@ ToolRet,tool_method_k0,qwen,multi,3559,985,696,635,346,8.120258499578533
 ToolRet,tool_method_k0,qwen,same_correct_first,186,162,98,73,9,34.40860215053764
 ToolRet,tool_semantic_k0,qwen,multi,3559,1028,696,623,291,9.328463051418936
 ToolRet,tool_semantic_k0,qwen,same_correct_first,190,163,91,80,8,37.89473684210527
+ToolRet,tool_method_flat,qwen,multi,3559,1000,696,648,344,8.541725203708909
+ToolRet,tool_method_flat,qwen,same_correct_first,181,157,95,70,8,34.25414364640884
 SynthTools,RQ1,weaver,multi,7984,3231,3678,415,862,-5.598697394789581
 SynthTools,RQ1,weaver,same_correct_first,1482,750,828,64,142,-5.263157894736848
 SynthTools,synth_method_full,weaver,multi,7984,1660,3678,92,2110,-25.275551102204407
