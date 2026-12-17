@@ -3,8 +3,8 @@ Core75,core_method_full,primary,verified,4
 Core75,core_semantic_full,primary,verified,4
 Core75,core_method_k0,primary,verified,4
 Core75,core_semantic_k0,primary,verified,4
-Core75,core_method_last,supplement,pending,0
-Core75,core_method_flat,supplement,pending,0
+Core75,core_method_last,supplement,verified,4
+Core75,core_method_flat,supplement,verified,4
 SRA-Bench,sra_method_full,primary,verified,3
 SRA-Bench,sra_semantic_full,primary,verified,3
 SRA-Bench,sra_method_k0,primary,verified,3
@@ -15,11 +15,11 @@ ToolRet,tool_method_full,primary,verified,2
 ToolRet,tool_semantic_full,primary,verified,2
 ToolRet,tool_method_k0,primary,verified,2
 ToolRet,tool_semantic_k0,primary,verified,2
-ToolRet,tool_method_last,supplement,pending,0
+ToolRet,tool_method_last,supplement,verified,2
 ToolRet,tool_method_flat,supplement,verified,2
 SynthTools,synth_method_full,primary,verified,3
 SynthTools,synth_semantic_full,primary,verified,3
 SynthTools,synth_method_k0,primary,verified,3
 SynthTools,synth_semantic_k0,primary,verified,3
-SynthTools,synth_method_last,supplement,pending,0
-SynthTools,synth_method_flat,supplement,pending,0
+SynthTools,synth_method_last,supplement,verified,3
+SynthTools,synth_method_flat,supplement,verified,3
